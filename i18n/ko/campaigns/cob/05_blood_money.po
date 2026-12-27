@@ -31,7 +31,7 @@ msgid "Put Foyer into play, (Boring Party) side faceup."
 msgstr "‘현관’을 (지루한 파티) 면이 보이도록 플레이 영역에 둡니다."
 
 msgid "Set Master Bedroom aside, out of play."
-msgstr "‘요제프의 침실’을 비플레이 상태로 치워 둡니다."
+msgstr "‘안방’을 비플레이 상태로 치워 둡니다."
 
 msgid "Each investigator begins play at Foyer."
 msgstr "모든 조사자는 ‘현관’에서 시작합니다."
