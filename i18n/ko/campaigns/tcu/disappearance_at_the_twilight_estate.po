@@ -76,7 +76,7 @@ msgid "Cross off <i>Gavriella Mizrah</i> from the <i>Missing Persons</i> section
 msgstr "캠페인 기록지의 “실종자” 항목에서 선택하지 않은 <i>가브리엘라 미즈라</i> 조사자 이름에 모두 취소선을 긋습니다."
 
 msgid "Cross off <i>Jerome Davids</i> from the <i>Missing Persons</i> section of your Campaign Log."
-msgstr "캠페인 기록지의 “실종자” 항목에서 선택하지 않은 <i>제롬 데이비드</i> 조사자 이름에 모두 취소선을 긋습니다."
+msgstr "캠페인 기록지의 “실종자” 항목에서 선택하지 않은 <i>제롬 데이비즈</i> 조사자 이름에 모두 취소선을 긋습니다."
 
 msgid "Cross off <i>Valentino Rivas</i> from the <i>Missing Persons</i> section of your Campaign Log."
 msgstr "캠페인 기록지의 “실종자” 항목에서 선택하지 않은 <i>발렌티노 리바스</i> 조사자 이름에 모두 취소선을 긋습니다."
@@ -268,7 +268,7 @@ msgid "#name# was pulled into the spectral realm."
 msgstr "#name#의 존재가 혼령계로 끌려갔다"
 
 msgid "What happened to Jerome Davids?"
-msgstr "제롬 데이비드에게 무슨 일이 일어났습니까?"
+msgstr "제롬 데이비즈에게 무슨 일이 일어났습니까?"
 
 msgctxt "masculine"
 msgid "Taken by the Watcher"
