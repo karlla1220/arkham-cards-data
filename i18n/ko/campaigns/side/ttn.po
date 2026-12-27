@@ -101,7 +101,7 @@ msgid "Place the Leads deck next to the scenario reference card."
 msgstr "실마리 덱을 시나리오 참조 카드 옆에 놓습니다."
 
 msgid "<i>Note:</i> The Abductor enemy in the <b>Dimensional Madness</b> encounter set is a double-sided card. For the best experience, do not look at the reverse side of Abductor until explicitly instructed to do so."
-msgstr "<i>알아두기:</i> <b>차원의 광기</b> 조우 세트의 ‘납치자’ 적은 양면 카드입니다. 최상의 경험을 위해서는, 명시적으로 지시를 받기 전까지 ‘납치자’의 반대쪽 면을 보지 마세요."
+msgstr "<i>알아두기:</i> <b>차원의 광기</b> 조우 세트의 ‘납치범’ 적은 양면 카드입니다. 최상의 경험을 위해서는, 명시적으로 지시를 받기 전까지 ‘납치범’의 반대쪽 면을 보지 마세요."
 
 msgid "Codex C"
 msgstr "서고 C"
@@ -314,7 +314,7 @@ msgid "Each investigator moves directly to Bone Pit."
 msgstr "모든 조사자는 ‘뼈 구덩이’로 곧바로 이동합니다."
 
 msgid "Flip Abductor to its Dimensional Shambler side and move it to Bone Pit (or spawn it at Bone Pit, if it is set-aside)."
-msgstr "‘납치자’를 ‘차원 속을 휘청대는 자’ 면으로 뒤집고 ‘뼈 구덩이’로 이동시킵니다(치워 둔 상태라면, ‘뼈 구덩이’에 출현시킵니다)."
+msgstr "‘납치범’을 ‘차원 속을 휘청대는 자’ 면으로 뒤집고 ‘뼈 구덩이’로 이동시킵니다(치워 둔 상태라면, ‘뼈 구덩이’에 출현시킵니다)."
 
 msgid "Add the set-aside agenda 4a—“Into the Pit” to the agenda deck. Advance directly to agenda 4a (do not resolve any other agendas)."
 msgstr "치워 두었던 주요사건 4a—“구덩이 속으로”를 주요사건 덱에 추가합니다. 곧바로 주요사건 4a로 진행합니다(다른 주요사건은 해결하지 않습니다)."
