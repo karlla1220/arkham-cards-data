@@ -1343,13 +1343,13 @@ msgid "Bystanders"
 msgstr "행인"
 
 msgid "River of Blood"
-msgstr ""
+msgstr "피의 강"
 
 msgid "New Horizons"
-msgstr ""
+msgstr "새로운 지평"
 
 msgid "Blood Money"
-msgstr ""
+msgstr "피 묻은 돈"
 
 msgid "Afflicted"
 msgstr ""
@@ -1367,7 +1367,7 @@ msgid "Bloodthirst"
 msgstr ""
 
 msgid "Children of Blood"
-msgstr ""
+msgstr "피의 자식들"
 
 msgid "Hunted"
 msgstr ""
@@ -1409,7 +1409,7 @@ msgid "Unbound Dimensions"
 msgstr ""
 
 msgid "Traces to Nowhere"
-msgstr ""
+msgstr "끊어진 흔적"
 
 msgid "Dimensional Madness"
 msgstr ""
