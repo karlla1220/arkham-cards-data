@@ -103,13 +103,13 @@ msgid "Don't Forget Your PPE"
 msgstr "보호구 착용은 필수"
 
 msgid "Finish <i>Children of Blood</i> with 0 [blood] tokens in the chaos bag."
-msgstr "혼돈 주머니에 [blood] 토큰이 0개인 상태로 <i>피의 자식들</i>을 완료하십시오."
+msgstr "혼돈 주머니에 [blood] 토큰이 0개인 상태로 <i>피의 자손</i>을 완료하십시오."
 
 msgid "Bathed in Blood"
 msgstr "피로 목욕하다"
 
 msgid "Finish <i>Children of Blood</i> with 12 [blood] tokens in the chaos bag."
-msgstr "혼돈 주머니에 [blood] 토큰이 12개인 상태로 <i>피의 자식들</i>을 완료하십시오."
+msgstr "혼돈 주머니에 [blood] 토큰이 12개인 상태로 <i>피의 자손</i>을 완료하십시오."
 
 msgid "And All I Got Were These Bloody Fangs"
 msgstr "남은 건 이 피 묻은 송곳니뿐"
@@ -121,7 +121,7 @@ msgid "It's Part of My Backstory"
 msgstr "이게 다 제 과거사라서요"
 
 msgid "Complete <i>Children of Blood</i> with the following investigators:"
-msgstr "다음 조사자로 <i>피의 자식들</i>을 완료하십시오:"
+msgstr "다음 조사자로 <i>피의 자손</i>을 완료하십시오:"
 
 msgid "Daniela Reyes"
 msgstr "다니엘라 레예스"
@@ -133,4 +133,4 @@ msgid "Waterfront Wet Work"
 msgstr "강변의 피 튀기는 작업"
 
 msgid "Complete <i>Children of Blood</i> campaign on the following difficulties:"
-msgstr "다음 난이도로 <i>피의 자식들</i> 캠페인을 완료하십시오:"
+msgstr "다음 난이도로 <i>피의 자손</i> 캠페인을 완료하십시오:"

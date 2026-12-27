@@ -1367,7 +1367,7 @@ msgid "Bloodthirst"
 msgstr ""
 
 msgid "Children of Blood"
-msgstr "피의 자식들"
+msgstr "피의 자손"
 
 msgid "Hunted"
 msgstr ""

@@ -19,7 +19,7 @@ msgstr ""
 "그러나 아무리 멀리 떠나도, 모든 것을 거의 다 잊었다 싶어도, 몇 달이 지나지 않아 아컴을 괴롭히던 혼란의 전조와 비슷한 소식이 들려옵니다. 즈부라모아르테의 오염된 피와 핏빛 교단의 음모가 뉴잉글랜드 전역으로 퍼져 나가고 있습니다. 더는 달아날 곳이 없어질 때까지, 시간이 얼마나 남았을까요?"
 
 msgid "Check Campaign Log. If both <i>the investigators stopped the children of blood</i> and <i>the investigators defeated Zburamoarte</i>:"
-msgstr "캠페인 기록지를 확인합니다. <i>조사자들이 피의 자식들을 막았다</i>와 <i>조사자들이 즈부라모아르테를 쓰러뜨렸다</i>가 둘 다 기록되어 있다면:"
+msgstr "캠페인 기록지를 확인합니다. <i>조사자들이 피의 자손을 막았다</i>와 <i>조사자들이 즈부라모아르테를 쓰러뜨렸다</i>가 둘 다 기록되어 있다면:"
 
 msgid "The events of the penthouse in Northside finally behind you, it seems that at long last the city of Arkham can breathe a sigh of relief. As the days begin to pass, the people who were subjected to the tainted blood of Zburamoarte at the hands of the cult begin to recover. They are weak, disoriented, and lacking any memory of their transformations. Against all odds, it seems that the diabolical machinations of Howard Wilkes and the Cult of the Sanguine Order are finally put to rest."
 msgstr "아컴 북부의 펜트하우스에서 벌어진 일도 마침내 지난 일이 되고, 아컴 시는 이제야 안도의 한숨을 내쉴 수 있을 듯합니다. 하루하루 지나면서, 사교의 손에 즈부라모아르테의 오염된 피를 받아들였던 사람들도 회복하기 시작합니다. 몸은 쇠약하고 정신은 혼미하며, 자신이 변했던 일은 전혀 기억하지 못합니다. 믿기 어려운 일이지만, 하워드 윌크스와 핏빛 교단의 사악한 음모는 마침내 막을 내린 듯합니다."

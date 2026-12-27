@@ -244,10 +244,10 @@ msgid "Gain 1 clue <i>(from the token pool)</i>. Then, if Detective Reynolds is 
 msgstr "단서를 1개 획득합니다<i>(토큰 저장소에서 가져옵니다)</i>. 그런 다음, ‘레이놀즈 형사’가 어느 조사자의 조종하에 플레이 상태라면, 그 조사자는 단서를 1개 획득합니다<i>(토큰 저장소에서 가져옵니다)</i>."
 
 msgid "the investigators failed to stop the children of blood."
-msgstr "조사자들이 피의 자식들을 막는 데 실패했다."
+msgstr "조사자들이 피의 자손을 막는 데 실패했다."
 
 msgid "the investigators stopped the children of blood."
-msgstr "조사자들이 피의 자식들을 막았다."
+msgstr "조사자들이 피의 자손을 막았다."
 
 msgid "Each investigator suffers 1 physical trauma and 1 mental trauma, as they never fully recover from what they witnessed in their investigation."
 msgstr "조사 중에 목격한 것으로부터 영영 온전히 회복하지 못하기에, 각 조사자는 육체적 트라우마 1씩과 정신적 트라우마 1씩을 겪습니다."
