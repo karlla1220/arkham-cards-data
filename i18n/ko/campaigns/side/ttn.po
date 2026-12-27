@@ -12,10 +12,10 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 
 msgid "Abducted"
-msgstr ""
+msgstr "납치"
 
 msgid "Something Abducts..."
-msgstr ""
+msgstr "무언가가 ~을(를) 납치합니다…"
 
 msgid ""
 "During the scenario, some scenario abilities may cause cards to become abducted. Cards may become abducted from: an investigator’s hand, play area, deck, or discard pile; from a location; or from the encounter deck.\n"
@@ -23,23 +23,29 @@ msgid ""
 "While a unique (✷) player card is abducted, other copies of that card cannot be played, or enter play, until each copy of that card has been rescued (see “Rescued” on the following page). If another copy of that card is already in play when the unique player card is abducted, the copy in play is immediately discarded to its owner’s discard pile.\n"
 "The investigators may reference abducted cards at any time, but abducted cards cannot be targeted by game effects unless explicitly stated otherwise."
 msgstr ""
+"시나리오를 진행하는 동안, 몇몇 시나리오 기능에 의해 카드가 납치될 수 있습니다. 조사자의 손, 플레이 영역, 덱, 버린 카드 더미에 있는 카드, 장소에 있는 카드, 조우 덱에 있는 카드가 납치될 수 있습니다.\n"
+"카드가 납치되면, 그 카드를 시나리오 참조 카드 밑에 뒷면이 보이게 놓습니다(이후에 게임 효과에 의해 납치된 카드가 다른 곳에 놓일 수도 있습니다).\n"
+"고유(✷) 플레이어 카드가 납치된 동안, 그 카드의 납치된 사본이 모두 구출될 때까지 그 카드의 다른 사본을 플레이할 수도, 플레이 영역에 들어오게 할 수도 없습니다(다음 쪽의 “구출” 참조). 고유 플레이어 카드가 납치될 때 그 카드의 다른 사본이 이미 플레이 상태라면, 플레이 상태인 그 사본을 즉시 소유자의 버린 카드 더미에 버립니다.\n"
+"조사자들은 언제라도 납치된 카드를 확인할 수 있지만, 달리 명시되어 있지 않은 한 납치된 카드를 게임 효과의 대상으로 삼을 수는 없습니다."
 
 msgid "Many cards in this scenario use the phrase “something abducts...” This is a loaded phrase that causes a card to be abducted. The text has been chosen to increase immersion in the mystery and help maintain the presence of an unknown entity behind the disappearances in the game."
-msgstr ""
+msgstr "이번 시나리오의 많은 카드에는 “무언가가 ~을(를) 납치합니다…”라는 문구가 등장합니다. 이는 카드가 납치되게 하는 특별한 의미를 가진 문구입니다. 수수께끼에 더욱 몰입하게 하고, 게임에서 벌어지는 실종 사건의 배후에 정체를 알 수 없는 존재가 있다는 느낌을 살리기 위해 이러한 표현을 사용했습니다."
 
 msgid ""
 "During the scenario, investigators may be presented with opportunities to rescue abducted cards.\n"
 "When a player is instructed to rescue a card, they draw 1 of the abducted cards at random. What happens to a rescued card is determined by the type of card drawn:"
 msgstr ""
+"시나리오를 진행하는 동안, 조사자들에게 납치된 카드를 구출할 기회가 주어질 수 있습니다.\n"
+"카드를 구출하라는 지시를 받은 플레이어는 납치된 카드 중에서 무작위로 1장을 뽑습니다. 구출된 카드를 어떻게 처리할지는 뽑은 카드의 종류에 따라 결정됩니다:"
 
 msgid "If the drawn card is a story asset, it is added to the victory display."
-msgstr ""
+msgstr "뽑은 카드가 이야기 자산이라면, 그 카드를 승점 더미에 추가합니다."
 
 msgid "If the drawn card is a player card, it is added to its owner’s hand. <i>(Remember: If multiple copies of the same unique </i>(✷)<i> card have been abducted, each copy of that card must be rescued before any copy may enter play.)</i>"
-msgstr ""
+msgstr "뽑은 카드가 플레이어 카드라면, 그 카드를 소유자의 손에 추가합니다. <i>(알아두기: 같은 고유</i>(✷)<i> 카드의 사본이 여러 장 납치되었다면, 그 카드의 모든 사본을 구출해야만 그 사본이 플레이 영역에 들어올 수 있습니다.)</i>"
 
 msgid "If the drawn card is a treachery or enemy, it is resolved as if it were drawn from the top of the encounter deck."
-msgstr ""
+msgstr "뽑은 카드가 음모 또는 적이라면, 그 카드를 조우 덱 맨 위에서 뽑은 것처럼 해결합니다."
 
 msgid ""
 "Ever since their arrival in Arkham, the Husserl family has been the center of one scandal or another, with each member of the family intent on making waves. Josephine Husserl, matriarch of the family, threw swanky parties for the real movers and shakers of the city. While she entertained guests from all walks of life, her husband Elias would hold secret meetings with mob bosses, local politicians, and even members of the police force. The Husserls had money to invest, and they saw Arkham as rife with opportunity.\n"
@@ -47,351 +53,382 @@ msgid ""
 "But the controversy came to a head when Elias Husserl Sr. went missing one evening. He had been on his way to a private meeting in French Hill, and he never returned. Frustrated by the lack of initiative from the police force, Josephine hired private detective Aziza Steer, who wasted no time in digging into Elias’s many contacts. After a couple of weeks with little progress, Aziza reached out to you for assistance in the investigation.\n"
 "But once you arrived, Aziza was nowhere to be found. Now, alone in her office, it is up to you to discover what happened to Aziza and Elias Sr."
 msgstr ""
+"후설 가문은 아컴에 도착한 이래로 늘 이런저런 추문의 중심에 있었고, 가문 사람들은 하나같이 풍파를 일으키지 못해 안달이었습니다. 가문의 안주인인 조세핀 후설은 도시를 주무르는 실력자들을 위해 호화로운 파티를 열었습니다. 그녀가 각계각층의 손님을 접대하는 동안, 남편 엘리아스는 마피아 두목과 지역 정치인, 심지어 경찰 관계자들과도 은밀히 만났습니다. 후설 가문에는 투자할 돈이 있었고, 그들의 눈에 아컴은 기회가 넘쳐나는 곳이었습니다.\n"
+"그러나 엘리아스와 조세핀의 자식들은 저마다 아컴의 다른 유력 인사들과 마찰을 빚었습니다. 가문의 재산을 도박으로 날리는 알브레히트, 형편없는 거래만 맺고 다니는 엘리아스 주니어, 상류 사회의 관심을 전혀 끌지 못하는 리나의 그림, 가족과 거리를 두려 애쓰지만 번번이 실패하는 아델까지, 후설 가문을 둘러싼 소문이 거리마다 무성했습니다. 그런데 놀랍게도 『아컴 애드버타이저』에는 그들의 좋은 면만이 실렸습니다. 보잘것없는 자선 활동을 부풀릴 대로 부풀려 기삿거리로 만들어 냈던 것입니다.\n"
+"그러다 어느 날 저녁 엘리아스 후설 시니어가 실종되면서 논란은 정점에 달했습니다. 그는 비밀 회동을 위해 프랑스 언덕으로 가던 길이었고, 끝내 돌아오지 않았습니다. 경찰이 좀처럼 나서지 않자 답답해진 조세핀은 사립 탐정 아지자 스티어를 고용했고, 아지자는 지체 없이 엘리아스의 수많은 인맥을 파헤치기 시작했습니다. 두어 주가 지나도록 별다른 진전이 없자, 아지자는 당신에게 조사를 도와 달라고 연락했습니다.\n"
+"그러나 당신이 도착했을 때, 아지자는 어디에도 없었습니다. 이제 그녀의 사무실에 홀로 남은 당신이 아지자와 엘리아스 시니어에게 무슨 일이 일어났는지 밝혀내야 합니다."
 
 msgid "Put the following locations into play: Steer’s Office, Merchant District, French Hill, South Church, and Historical Society."
-msgstr ""
+msgstr "다음 장소를 플레이 영역에 둡니다: ‘스티어의 집무실’, ‘상업지구’, ‘프랑스 언덕’, ‘남부 성당’, ‘아컴 사학회’."
 
 msgid "Each investigator begins play at Steer’s Office."
-msgstr ""
+msgstr "모든 조사자는 ‘스티어의 집무실’에서 시작합니다."
 
 msgid "Spawn 1 of the Hired Enforcer enemies at Merchant District."
-msgstr ""
+msgstr "‘고용된 해결사’ 적 중 1장을 ‘상업지구’에 출현시킵니다."
 
 msgid "Find the Aziza Steer <i>(Has a Bone to Pick)</i> story asset and place her facedown beneath the scenario reference card. Aziza Steer has been abducted!"
-msgstr ""
+msgstr "‘아지자 스티어<i>(앙심을 품었다)</i>’ 이야기 자산을 찾아 시나리오 참조 카드 밑에 뒷면이 보이게 놓습니다. 아지자 스티어가 납치되었습니다!"
 
 msgid "Set the following cards aside, out of play:"
-msgstr ""
+msgstr "다음 카드를 비플레이 상태로 치워 둡니다:"
 
 msgid "The 6 [[Suspect]] story assets."
-msgstr ""
+msgstr "[[용의자]] 이야기 자산 6장."
 
 msgid "The Crooked Cops enemy and all 3 [[Culprit]] enemies."
-msgstr ""
+msgstr "‘부패 경찰’ 적과 [[범인]] 적 3장 모두."
 
 msgid "Agenda 4a—“Into the Pit” and all 3 copies of act 4a."
-msgstr ""
+msgstr "주요사건 4a—“구덩이 속으로”와 주요목적 4a 사본 3장 모두."
 
 msgid "The Arkham Advertiser, Train Station, and Tick-Tock Club locations, as well as both copies of the Duterte Funeral Home location and both copies of the Meiger Estate location."
-msgstr ""
+msgstr "‘아컴 애드버타이저’, ‘열차역’, ‘틱톡 클럽’ 장소, ‘두테르테 장례식장’ 장소 사본 2장 모두, ‘마이거 저택’ 장소 사본 2장 모두."
 
 msgid "The 4 [[Witness]] story assets (Adele Husserl, Josephine Husserl, Charles Tamm, and Gladys Washington)."
-msgstr ""
+msgstr "[[목격자]] 이야기 자산 4장(‘아델 후설’, ‘조세핀 후설’, ‘찰스 탬’, ‘글래디스 워싱턴’)."
 
 msgid "The <b>Dimensional Madness</b> encounter set."
-msgstr ""
+msgstr "<b>차원의 광기</b> 조우 세트."
 
 msgid "Create the Leads deck by shuffling the 4 set-aside [[Witness]] story assets along with the top 2 cards of the encounter deck (top 3 cards instead if there are 3 or 4 investigators in the game)."
-msgstr ""
+msgstr "치워 두었던 [[목격자]] 이야기 자산 4장과 조우 덱 맨 위 카드 2장(세 명 이상이 게임을 한다면 그 대신 맨 위 카드 3장)을 함께 섞어 실마리 덱을 만듭니다."
 
 msgid "The Leads deck is a special deck of scenario cards. When an investigator is instructed to draw a card from the Leads deck, they resolve it as if it were drawn from the encounter deck."
-msgstr ""
+msgstr "실마리 덱은 시나리오 카드로 구성된 특수한 덱입니다. 실마리 덱에서 카드를 뽑으라는 지시를 받은 조사자는 그 카드를 조우 덱에서 뽑은 것처럼 해결합니다."
 
 msgid "Place the Leads deck next to the scenario reference card."
-msgstr ""
+msgstr "실마리 덱을 시나리오 참조 카드 옆에 놓습니다."
 
 msgid "<i>Note:</i> The Abductor enemy in the <b>Dimensional Madness</b> encounter set is a double-sided card. For the best experience, do not look at the reverse side of Abductor until explicitly instructed to do so."
-msgstr ""
+msgstr "<i>알아두기:</i> <b>차원의 광기</b> 조우 세트의 ‘납치자’ 적은 양면 카드입니다. 최상의 경험을 위해서는, 명시적으로 지시를 받기 전까지 ‘납치자’의 반대쪽 면을 보지 마세요."
 
 msgid "Codex C"
-msgstr ""
+msgstr "서고 C"
 
 msgid "Codex D"
-msgstr ""
+msgstr "서고 D"
 
 msgid "Codex E"
-msgstr ""
+msgstr "서고 E"
 
 msgid "Codex F"
-msgstr ""
+msgstr "서고 F"
 
 msgid "Codex G"
-msgstr ""
+msgstr "서고 G"
 
 msgid "Codex H"
-msgstr ""
+msgstr "서고 H"
 
 msgid "Codex I"
-msgstr ""
+msgstr "서고 I"
 
 msgid "Codex J"
-msgstr ""
+msgstr "서고 J"
 
 msgid "[codex] Codex A: Josephine Husserl"
-msgstr ""
+msgstr "[codex] 서고 A: 조세핀 후설"
 
 msgid ""
 "Josephine turns her steely glare on you. Her thin lips and furrowed brow tell you she’s not excited to see you. She offers a forced smile to those around her as she gently pulls you aside. “Whoever is behind this,” she says just above a whisper, “they know my family. It has to be either a close business associate of Elias’s, or one of my own children” When you look on her with surprise, she offers a slight shrug of one shoulder. “Heaven forbid,” she adds nonchalantly.\n"
 "You ask whether there’s anyone in particular you should look into. “My daughter, Lina,” Josephine says. “She’s been to the church a lot lately. Probably guilty about something.” She sips her drink. “And Albrecht. He can’t keep himself away from the cards, and he’s been seeing some reporter at least once a week.”"
 msgstr ""
+"조세핀이 강철 같은 눈빛으로 당신을 쏘아봅니다. 얇은 입술과 찌푸린 이마를 보니, 당신을 반기지 않는 것이 분명합니다. 그녀는 주위 사람들에게 억지 미소를 지어 보이며 당신을 슬며시 한쪽으로 데려갑니다. “이 일의 배후가 누구든,” 그녀가 속삭임에 가까운 목소리로 말합니다. “우리 가족을 아는 사람이에요. 엘리아스와 가까운 사업 동료거나, 내 자식 중 하나겠죠.” 당신이 놀란 눈으로 바라보자, 그녀는 한쪽 어깨를 살짝 으쓱합니다. “그럴 리 없길 바라지만요.” 그녀가 태연하게 덧붙입니다.\n"
+"당신은 특별히 조사해 볼 만한 사람이 있는지 묻습니다. “내 딸, 리나요.” 조세핀이 말합니다. “요즘 성당에 부쩍 자주 가더군요. 뭔가 켕기는 게 있나 보죠.” 그녀가 술을 한 모금 마십니다. “그리고 알브레히트. 그 애는 카드판에서 떨어질 줄을 모르고, 적어도 일주일에 한 번은 웬 기자를 만나고 있어요.”"
 
 msgid "Search the chaos bag for a [cultist] token and seal it on the scenario reference card. Add Josephine Husserl to the victory display."
-msgstr ""
+msgstr "혼돈 주머니에서 [cultist] 토큰을 1개 찾아 시나리오 참조 카드에 봉인합니다. ‘조세핀 후설’을 승점 더미에 추가합니다."
 
 msgid "[codex] Codex B: Adele Husserl"
-msgstr ""
+msgstr "[codex] 서고 B: 아델 후설"
 
 msgid ""
 "Adele sighs in exasperation at your questions. “Look, you’re wasting your time,” she says. “I’ve done much to cut my family’s influence out of my life. Other than a few hundred dollars—which Albrecht insisted I take—everything I have, I earned.” She shakes her head helpessly. “He said I deserved it for staying out of the papers.”\n"
 "You ask whether she’s had contact with anyone else, and she nods. “Junior,” she says. “I spoke to him at Velma’s a couple of nights ago. He seemed anxious about something. Nervous. He said he was going to leave town, and asked if I would go with. I told him no. Now that I’m on my own, I’ve made friends here in Arkham. People I can actually rely on. I don’t want to start all over again. Besides, I don’t trust his assistant, Mr. Peel.”"
 msgstr ""
+"당신의 질문에 아델이 짜증스럽게 한숨을 내쉽니다. “이봐요, 시간 낭비예요.” 그녀가 말합니다. “나는 내 인생에서 가족의 영향력을 끊어 내려고 정말 애썼어요. 알브레히트가 한사코 받으라고 한 몇백 달러 말고는, 내가 가진 건 전부 내 힘으로 번 거예요.” 그녀가 어쩔 수 없다는 듯 고개를 젓습니다. “신문에 오르내리지 않았으니 받을 자격이 있다나요.”\n"
+"다른 가족과 연락한 적이 있는지 묻자, 그녀가 고개를 끄덕입니다. “주니어요.” 그녀가 말합니다. “이틀 전 밤에 벨마네 식당에서 만났어요. 뭔가 불안해 보이더군요. 초조해하고. 이 도시를 떠날 거라면서, 나한테도 같이 가겠느냐고 물었어요. 싫다고 했죠. 독립하고 나서 여기 아컴에 친구도 생겼거든요. 정말로 믿고 기댈 수 있는 사람들이요. 처음부터 다시 시작하고 싶지는 않아요. 게다가 그 애의 조수인 필 씨도 믿음이 안 가고요.”"
 
 msgid "Search the chaos bag for a [tablet] token and seal it on the scenario reference card. Add Adele Husserl to the victory display."
-msgstr ""
+msgstr "혼돈 주머니에서 [tablet] 토큰을 1개 찾아 시나리오 참조 카드에 봉인합니다. ‘아델 후설’을 승점 더미에 추가합니다."
 
 msgid "[codex] Codex C: Gladys Washington"
-msgstr ""
+msgstr "[codex] 서고 C: 글래디스 워싱턴"
 
 msgid ""
 "“You’re taking over for Aziza?” Gladys asks you. “I’m glad. The Husserls aren’t all bad.”\n"
 "You ask her whom she means, and after a beat she says “I used to be close with Lina. She’s a painter. And her art is very... unique. She’s held exhibitions up in the Merchant District, trying to sell some pieces. But she’s not had much success, and I can tell it eats away at her.” You ask if there’s anyone else. “Maybe keep an eye on Junior? Lina has said he wants to leave town. I’m no detective, but given all that’s happened, it seems like suspicious timing to me.”\n"
 "You thank Gladys for the information and go to leave, but she raises a hand to stop you. “Something strange that happened the other day. I came in to work in the morning, and the front door was broken. Like it was forced open from the inside.” She shrugs. “Nobody here but me and the deceased,” she says. “But the basement has been smelling stranger than normal. Would you mind taking a look, if you get the chance?”"
 msgstr ""
+"“당신이 아지자의 일을 이어받는다고요?” 글래디스가 묻습니다. “다행이네요. 후설 집안 사람들이 다 나쁜 건 아니거든요.”\n"
+"누구를 말하는 것인지 묻자, 그녀는 잠시 뜸을 들이다 말합니다. “예전에 리나와 가깝게 지냈어요. 화가인데, 그림이 아주… 독특하죠. 상업지구에서 전시회를 열고 작품을 팔아 보려고도 했어요. 하지만 별 성과가 없었고, 그것 때문에 속이 타들어 가는 게 보여요.” 다른 사람은 없는지 묻습니다. “주니어를 눈여겨보는 건 어때요? 리나 말로는, 주니어가 이 도시를 떠나고 싶어 한대요. 내가 탐정은 아니지만, 그동안 벌어진 일을 생각하면 시기가 참 수상하잖아요.”\n"
+"글래디스에게 감사를 표하고 떠나려는데, 그녀가 손을 들어 당신을 붙잡습니다. “며칠 전에 이상한 일이 있었어요. 아침에 출근해 보니 정문이 부서져 있더라고요. 꼭 안에서 억지로 연 것처럼요.” 그녀가 어깨를 으쓱합니다. “여기엔 나하고 고인들뿐인데 말이죠. 그런데 지하실에서 평소보다 이상한 냄새가 나요. 기회가 되면 한번 살펴봐 주시겠어요?”"
 
 msgid "Search the chaos bag for a [skull] token and seal it on the scenario reference card. Add Gladys Washington to the victory display."
-msgstr ""
+msgstr "혼돈 주머니에서 [skull] 토큰을 1개 찾아 시나리오 참조 카드에 봉인합니다. ‘글래디스 워싱턴’을 승점 더미에 추가합니다."
 
 msgid "[codex] Codex D: Charles Tamm"
-msgstr ""
+msgstr "[codex] 서고 D: 찰스 탬"
 
 msgid "If this is the first time this codex has been triggered during this game:"
-msgstr ""
+msgstr "이번 게임 동안 이 서고가 처음으로 격발되었다면:"
 
 msgid ""
 "When you return to the office, a man in a crisp suit is seated with his feet up on the desk. You demand to know who he is.\n"
 "“Charles Tamm,” he says. “Mrs. Husserl has paid me to keep an eye on you.” He shrugs as he reaches into his pocket, producing and unwrapping a stick of chewing gum. He pops it into his mouth. “Of course, I could be convinced to turn in early tonight.”"
 msgstr ""
+"사무실로 돌아와 보니, 말쑥한 정장을 입은 남자가 책상 위에 발을 올린 채 앉아 있습니다. 당신은 대체 누구냐고 따져 묻습니다.\n"
+"“찰스 탬이오.” 그가 말합니다. “후설 부인이 당신을 지켜보라고 돈을 주더군.” 그는 어깨를 으쓱하며 주머니에서 껌을 하나 꺼내 포장을 벗기고는, 입에 쏙 집어넣습니다. “물론, 하기에 따라서는 오늘 밤 일찍 퇴근할 수도 있지만.”"
 
 msgid "“Well? Do we have a deal?”"
-msgstr ""
+msgstr "“자, 거래하겠소?”"
 
 msgid "Any investigator at Charles Tamm’s location may spend 4 resources to add him to the victory display. Otherwise, any investigator may trigger this codex again."
-msgstr ""
+msgstr "‘찰스 탬’이 있는 장소에 있는 조사자 중 아무나 자원을 4개 소비하여 그를 승점 더미에 추가해도 됩니다. 그렇게 하지 않았다면, 조사자들은 후에 이 서고를 다시 격발해도 됩니다."
 
 msgid "Spend 4 resources to add Charles Tamm to the victory display?"
-msgstr ""
+msgstr "자원을 4개 소비하여 ‘찰스 탬’을 승점 더미에 추가하시겠습니까?"
 
 msgid "[codex] Codex E: Albrecht Husserl"
-msgstr ""
+msgstr "[codex] 서고 E: 알브레히트 후설"
 
 msgid "Have the investigators “found record of Matilde’s bribe”?"
-msgstr ""
+msgstr "“조사자들이 마틸데의 뇌물 기록을 찾았다”를 기억하고 있습니까?"
 
 msgid ""
 "You confront Albrecht about all the bribes he’s been paying to the Arkham Police Force, as well as to the Arkham Advertiser. He raises his hands defensively, a desperate look in his eyes. “It was never supposed to go this far,” he says. “But when you have half a dozen mobsters breathing down your neck—not to mention your own father—you have to do something! And now it looks like I’ll have to clean this up, too.”\n"
 "He reaches into his coat pocket, producing a sealed glass jar. Floating inside is a fluorescent pink jellyfish-like creature. You rush to stop him, knocking the jar from his grasp to shatter on the floor."
 msgstr ""
+"당신은 알브레히트가 아컴 경찰은 물론 『아컴 애드버타이저』에까지 건네 온 온갖 뇌물에 대해 추궁합니다. 그는 절박한 눈빛으로 방어하듯 두 손을 듭니다. “일이 이렇게까지 커질 줄은 몰랐어요.” 그가 말합니다. “하지만 갱단 대여섯 명이 목을 조여 오면, 아버지는 말할 것도 없고, 뭐라도 해야 하잖아요! 그런데 이제 보니 이것도 내가 뒤처리를 해야겠군요.”\n"
+"그가 코트 주머니에서 밀봉된 유리병을 꺼냅니다. 그 안에는 형광 분홍색 해파리 같은 생물이 떠 있습니다. 당신은 황급히 달려들어 그의 손에서 유리병을 쳐 내고, 유리병은 바닥에 떨어져 산산조각이 납니다."
 
 msgid "Remember that “Albrecht is the culprit.”"
-msgstr ""
+msgstr "“알브레히트가 범인이다”라고 기억합니다."
 
 msgid "Skip to <b>Interlude: The Culprit</b>"
-msgstr ""
+msgstr "<b>막간: 범인</b>으로 건너뜁니다."
 
 msgid "Albrecht refuses to give a straight answer."
-msgstr ""
+msgstr "알브레히트가 솔직하게 대답하기를 거부합니다."
 
 msgid "[codex] Codex F: Matilde Correa"
-msgstr ""
+msgstr "[codex] 서고 F: 마틸데 코레아"
 
 msgid ""
 "You toss the stuffed envelope to Matilde. She catches it awkwardly, but she doesn’t even have to open it to know what it contains. “I needed the money!” she says. “And Albrecht was paying. Don’t act like you wouldn’t have taken the deal too!”\n"
 "You ask about the creature you read about, the jellyfish. “I don’t know what it is,” she says. “All I know is that Albrecht collects it from some mysterious people. He needs it to make people disappear.”\n"
 "You tell Matilde to find work in another town before you head out to confront Albrecht Husserl."
 msgstr ""
+"당신은 두툼한 봉투를 마틸데에게 던집니다. 그녀는 어설프게 봉투를 받아 들지만, 열어 볼 것도 없이 안에 무엇이 들었는지 압니다. “돈이 필요했어요!” 그녀가 말합니다. “알브레히트가 돈을 준다고 했고요. 당신이라면 그런 거래를 마다했을 것처럼 굴지 마세요!”\n"
+"당신은 기록에서 읽은 해파리 같은 생물에 대해 묻습니다. “그게 뭔지는 몰라요.” 그녀가 말합니다. “내가 아는 건, 알브레히트가 정체 모를 사람들한테서 그걸 받아 온다는 것뿐이에요. 사람들을 사라지게 하려면 그게 필요하대요.”\n"
+"당신은 마틸데에게 다른 도시에서 일자리를 찾아보라고 말하고, 알브레히트 후설을 추궁하러 떠납니다."
 
 msgid "Add Matilde Correa to the victory display."
-msgstr ""
+msgstr "‘마틸데 코레아’를 승점 더미에 추가합니다."
 
 msgid "[codex] Codex G: Vicar Yang"
-msgstr ""
+msgstr "[codex] 서고 G: 양 목사"
 
 msgid "If this is the first time this codex has been triggered this game:"
-msgstr ""
+msgstr "이번 게임에서 이 서고가 처음으로 격발되었다면:"
 
 msgid "The vicar is welcoming when you first arrive, but his demeanor changes to one of melancholic regret when you mention why you’re there. “I have met with Lina. The woman is plagued by terrible nightmares. But I can’t discuss the things she’s told me. She trusts me to respect her privacy.”"
-msgstr ""
+msgstr "목사는 처음에는 당신을 반갑게 맞이하지만, 찾아온 이유를 듣자 수심에 잠겨 안타까워하는 기색으로 바뀝니다. “리나를 만난 적이 있습니다. 끔찍한 악몽에 시달리고 있더군요. 하지만 리나가 제게 털어놓은 이야기를 말씀드릴 수는 없습니다. 제가 비밀을 지켜 주리라 믿고 있으니까요.”"
 
 msgid "The vicar will need some convincing."
-msgstr ""
+msgstr "목사를 설득해야 할 것 같습니다."
 
 msgid "Choose an investigator at Vicar Yang’s location to test [intellect] (3)"
-msgstr ""
+msgstr "‘양 목사’가 있는 장소에 있는 조사자 한 명을 선택하여 [intellect] (3)을 테스트합니다"
 
 msgid "He suggests that you visit the old manor in French Hill."
-msgstr ""
+msgstr "그는 프랑스 언덕에 있는 오래된 저택에 가 보라고 권합니다."
 
 msgid "Put the set-aside Meiger Estate <i>(Under New Ownership)</i> location into play, and add Vicar Yang to the victory display."
-msgstr ""
+msgstr "치워 두었던 ‘마이거 저택<i>(새로운 소유주)</i>’ 장소를 플레이 영역에 두고, ‘양 목사’를 승점 더미에 추가합니다."
 
 msgid "[codex] Codex H: Lina Husserl"
-msgstr ""
+msgstr "[codex] 서고 H: 리나 후설"
 
 msgid "Have the investigators “glimpsed another world”?"
-msgstr ""
+msgstr "“조사자들이 또 다른 세계를 엿보았다”를 기억하고 있습니까?"
 
 msgid ""
 "Tired of Lina giving you the run-around, you finally reveal what you witnessed at the Meiger Estate. Her brown eyes lock with yours in an intense glare. “It was open?” She asks, a hint of desperation in her voice. “The door from my dreams? Was it open?!”\n"
 "Before you can protest, she rushes past you. You follow her. As you cross town towards the Meiger Estate, she confesses how she had seen the door in her nightmares. She saw it so vividly and so frequently that she had to paint it. But after she had painted the door, something came through. It took her father. It took Aziza. And she wants to stop it before it can take anyone else. But before you can make it back to the estate, it seems that something has found you."
 msgstr ""
+"이리저리 말을 돌리는 리나에게 지친 당신은, 마침내 마이거 저택에서 목격한 것을 털어놓습니다. 그녀의 갈색 눈이 당신을 뚫어질 듯 쳐다봅니다. “열려 있었어요?” 그녀의 목소리에 절박함이 묻어납니다. “내 꿈속의 그 문이요? 열려 있었냐고요?!”\n"
+"당신이 말릴 새도 없이, 그녀가 당신을 지나쳐 뛰쳐나갑니다. 당신은 그 뒤를 쫓습니다. 도시를 가로질러 마이거 저택으로 향하는 동안, 그녀는 악몽 속에서 그 문을 보았다고 고백합니다. 너무나 생생하게, 너무나 자주 보았기에 그림으로 그릴 수밖에 없었다고 합니다. 그런데 그 문을 그리고 나자, 무언가가 그 문을 넘어왔습니다. 그것이 아버지를 데려갔습니다. 아지자도 데려갔습니다. 그녀는 그것이 또 다른 사람을 데려가기 전에 막고 싶어 합니다. 그러나 저택에 다다르기도 전에, 무언가가 먼저 당신을 찾아낸 듯합니다."
 
 msgid "Remember that “Lina opened the door.”"
-msgstr ""
+msgstr "“리나가 문을 열었다”라고 기억합니다."
 
 msgid "Lina refuses to give a straight answer."
-msgstr ""
+msgstr "리나가 솔직하게 대답하기를 거부합니다."
 
 msgid "[codex] Codex I: Elias Husserl Jr."
-msgstr ""
+msgstr "[codex] 서고 I: 엘리아스 후설 주니어"
 
 msgid ""
 "“Look, I know why you’re here,” Elias says. “But I’m not involved in any of that!” Before you can reply, the sound of someone approaching draws your attention. A tall man with a thin mustache and an exhausted look in his eye silently considers you for a moment. “Oh, Eugene,” Elias says, seeing the man. “I’m glad you’re here. Tell these people to leave me alone, will you?”\n"
 "Mr. Peel ignores Junior’s command. “You’re not going anywhere, Elias,” he says. “It’s time for you to make good on your deal.” A group of tough-looking goons with arcane symbols tattooed on their arms gather, ready to attack. These are no mere gangsters, but cultists in disguise! You tell Junior to get out of there."
 msgstr ""
+"“이봐요, 왜 왔는지는 압니다.” 엘리아스가 말합니다. “하지만 나는 그 일과 아무 상관이 없다고요!” 당신이 대답하기도 전에, 누군가 다가오는 소리가 들립니다. 가느다란 콧수염을 기른 키 큰 남자가 지친 눈빛으로 잠시 말없이 당신을 살펴봅니다. “아, 유진.” 남자를 본 엘리아스가 말합니다. “마침 잘 왔어. 이 사람들한테 날 좀 내버려 두라고 해 주겠나?”\n"
+"필 씨는 주니어의 명령을 무시합니다. “당신은 아무 데도 못 갑니다, 엘리아스.” 그가 말합니다. “이제 거래를 이행할 때입니다.” 팔에 불가사의한 상징을 문신으로 새긴 험상궂은 사내들이 모여들어 덤벼들 태세를 갖춥니다. 이들은 단순한 갱단이 아니라, 정체를 숨긴 사교도들입니다! 당신은 주니어에게 어서 달아나라고 외칩니다."
 
 msgid "Put the set-aside Eugene Peel story asset into play at Elias Husserl Jr.’s location."
-msgstr ""
+msgstr "치워 두었던 ‘유진 필’ 이야기 자산을 ‘엘리아스 후설 주니어’가 있는 장소에 플레이 상태로 둡니다."
 
 msgid "Search the encounter deck and discard pile for 1 [per_investigator] [[Syndicate]] enemies and spawn them at Elias Husserl Jr.’s location."
-msgstr ""
+msgstr "조우 덱과 버린 조우 카드 더미에서 [[조직원]] 적을 1 [per_investigator]장 찾아 ‘엘리아스 후설 주니어’가 있는 장소에 출현시킵니다."
 
 msgid "Add Elias Husserl Jr. to the victory display."
-msgstr ""
+msgstr "‘엘리아스 후설 주니어’를 승점 더미에 추가합니다."
 
 msgid "[codex] Codex J: Eugene Peel"
-msgstr ""
+msgstr "[codex] 서고 J: 유진 필"
 
 msgid ""
 "After you rough up Peel’s cultists, you grab him by the collar and toss him into some nearby trash cans. He sprawls onto the platform floorboards, covered in refuse.\n"
 "“You’re meddling in a deal you don’t understand,” Mr. Peel says. “Junior wanted money from me and my brothers, and we wanted influence in the city of Arkham. But when his father refused to honor the deal Junior made, we had him removed. We did the same to that other investigator, and we’ll do it to you, too!”\n"
 "He reaches into his pocket, producing a small glass jar with a strange, jellyfish-like creature inside. “Time to answer all of your questions!” he says, tossing the glass jar onto the ground at your feet, where it shatters, the tentacled creature spilling out onto the floor of the train platform."
 msgstr ""
+"필의 사교도들을 혼쭐낸 뒤, 당신은 필의 멱살을 잡아 근처 쓰레기통 쪽으로 내던집니다. 그는 쓰레기를 뒤집어쓴 채 승강장 바닥에 널브러집니다.\n"
+"“당신은 이해하지도 못하는 거래에 끼어들고 있어.” 필 씨가 말합니다. “주니어는 나와 내 형제들에게 돈을 원했고, 우리는 아컴 시에서 영향력을 원했지. 그런데 그자의 아비가 주니어가 맺은 거래를 지키지 않겠다기에, 우리가 치워 버렸다. 그 탐정도 똑같이 치워 버렸고, 이제 당신 차례야!”\n"
+"그가 주머니에서 작은 유리병을 꺼냅니다. 그 안에는 해파리처럼 생긴 기이한 생물이 들어 있습니다. “궁금한 걸 모조리 풀어 주지!” 그가 당신의 발치에 유리병을 내던집니다. 유리병이 산산조각 나고, 촉수 달린 생물이 승강장 바닥으로 쏟아져 나옵니다."
 
 msgid "Remember that “Eugene is not what he seems.”"
-msgstr ""
+msgstr "“유진은 겉보기와 다르다”라고 기억합니다."
 
 msgid "Interlude: The Culprit"
-msgstr ""
+msgstr "막간: 범인"
 
 msgid "The world around you suddenly opens up, your senses overwhelmed by a sudden flash of purple light and the sharp smell of ozone. You feel cold, clawed hands reach through the very air and grasp you, pulling you into the light. Your vision swirls, your head swims, and the next thing you know you’re plummeting through the air of an alien world. You land in a pool of thick gray ooze, human bones shifting and sinking all around you. Before you can think, you are struggling, swimming, trying to keep from descending below the surface of the strange ichor that clings to your clothes."
-msgstr ""
+msgstr "갑자기 주위의 세상이 활짝 열리며, 번쩍이는 보랏빛 섬광과 코를 찌르는 오존 냄새가 온 감각을 압도합니다. 발톱 달린 차가운 손이 허공을 뚫고 나와 당신을 움켜쥐고 빛 속으로 끌어당깁니다. 시야가 소용돌이치고 머리가 핑 돕니다. 정신을 차려 보니, 당신은 낯선 세계의 허공을 가르며 곤두박질치고 있습니다. 걸쭉한 회색 점액 웅덩이에 떨어지자, 사방에서 사람의 뼈가 이리저리 뒤척이며 가라앉습니다. 생각할 겨를도 없이, 당신은 옷에 들러붙는 기이한 점액 속으로 가라앉지 않으려고 발버둥 치며 헤엄칩니다."
 
 msgid "Put each set-aside [[Otherworld]] location into play."
-msgstr ""
+msgstr "치워 두었던 [[다른 세계]] 장소를 모두 플레이 영역에 둡니다."
 
 msgid "Each investigator moves directly to Bone Pit."
-msgstr ""
+msgstr "모든 조사자는 ‘뼈 구덩이’로 곧바로 이동합니다."
 
 msgid "Flip Abductor to its Dimensional Shambler side and move it to Bone Pit (or spawn it at Bone Pit, if it is set-aside)."
-msgstr ""
+msgstr "‘납치자’를 ‘차원 속을 휘청대는 자’ 면으로 뒤집고 ‘뼈 구덩이’로 이동시킵니다(치워 둔 상태라면, ‘뼈 구덩이’에 출현시킵니다)."
 
 msgid "Add the set-aside agenda 4a—“Into the Pit” to the agenda deck. Advance directly to agenda 4a (do not resolve any other agendas)."
-msgstr ""
+msgstr "치워 두었던 주요사건 4a—“구덩이 속으로”를 주요사건 덱에 추가합니다. 곧바로 주요사건 4a로 진행합니다(다른 주요사건은 해결하지 않습니다)."
 
 msgid "Check which of the following is true."
-msgstr ""
+msgstr "다음 중 어느 것이 참인지 확인합니다."
 
 msgid "If “Albrecht is the culprit”:"
-msgstr ""
+msgstr "“알브레히트가 범인이다”라면:"
 
 msgid "If “Lina opened the door”:"
-msgstr ""
+msgstr "“리나가 문을 열었다”라면:"
 
 msgid "If “Eugene is not what he seems”:"
-msgstr ""
+msgstr "“유진은 겉보기와 다르다”라면:"
 
 msgid ""
 "Squirming in the ooze beside you is the form of Albrecht Husserl. “What?!” he exclaims, slowly sinking into the ooze-filled pit of bones. “It wasn’t supposed to take me! This is all your fault!” He grasps the side of the pit and climbs out. Reaching into his coat again, he draws a gun. He levels the barrel at you as he stands on the edge of the pit, but the unearthly screech of a great monster draws his attention.\n"
 "You’ve come too far to let Albrecht die here in this hellish place. You need to get him back to Arkham, to face real justice for his crimes."
 msgstr ""
+"당신 옆의 점액 속에서 알브레히트 후설이 허우적거리고 있습니다. “뭐야?!” 점액으로 가득한 뼈 구덩이 속으로 서서히 가라앉으며 그가 소리칩니다. “날 데려가면 안 되는 거였다고! 다 당신 때문이야!” 그가 구덩이 가장자리를 붙잡고 기어 올라갑니다. 그러고는 다시 코트 속에 손을 넣어 총을 꺼냅니다. 구덩이 가장자리에 서서 당신에게 총구를 겨누지만, 거대한 괴물의 섬뜩한 울음소리가 그의 주의를 끕니다.\n"
+"여기까지 와서 알브레히트가 이 지옥 같은 곳에서 죽게 놔둘 수는 없습니다. 아컴으로 데려가, 저지른 죄에 대해 정당한 심판을 받게 해야 합니다."
 
 msgid "Remove the Albrecht Husserl story asset from the game."
-msgstr ""
+msgstr "‘알브레히트 후설’ 이야기 자산을 게임에서 제거합니다."
 
 msgid "Spawn the set-aside Albrecht Husserl enemy at Bone Pit."
-msgstr ""
+msgstr "치워 두었던 ‘알브레히트 후설’ 적을 ‘뼈 구덩이’에 출현시킵니다."
 
 msgid "Something abducts each [[Suspect]] story asset in play at an [[Arkham]] location, and each card in the Leads deck."
-msgstr ""
+msgstr "무언가가 [[아컴]] 장소에 있는 플레이 상태인 모든 [[용의자]] 이야기 자산과 실마리 덱의 모든 카드를 납치합니다."
 
 msgid "Gather all abducted cards and shuffle them together. Attach 1 [per_investigator] of these cards, at random, to Dimensional Shambler. Place the remaining cards facedown beneath Bone Pit."
-msgstr ""
+msgstr "납치된 카드를 모두 모아 함께 섞습니다. 그중 무작위로 1 [per_investigator]장을 ‘차원 속을 휘청대는 자’에게 부착합니다. 남은 카드는 ‘뼈 구덩이’ 밑에 뒷면이 보이게 놓습니다."
 
 msgid "<i>Note:</i> Cards attached to Dimensional Shambler are no longer considered to be abducted."
-msgstr ""
+msgstr "<i>알아두기:</i> ‘차원 속을 휘청대는 자’에게 부착된 카드는 더 이상 납치된 것으로 간주하지 않습니다."
 
 msgid "Add the set-aside act 4a—“Albrecht’s Gamble” to the act deck. Advance directly to act 4a (do not resolve act 3b)."
-msgstr ""
+msgstr "치워 두었던 주요목적 4a—“알브레히트의 도박”을 주요목적 덱에 추가합니다. 곧바로 주요목적 4a로 진행합니다(주요목적 3b는 해결하지 않습니다)."
 
 msgid ""
 "Squirming in the ooze beside you is the form of Lina Husserl. She grasps the side of the pit and climbs out, spitting ichor onto the ground as she catches her breath. She looks down at you with an expression of fear and bewilderment, when slowly an alien form draws up behind her. The hulking, spiked silhouette of the creature looms over Lina as she turns to face it. “I’ve seen you before,” she says. “You’re here because of me. You’re here for me!”\n"
 "You’ve come too far to let Lina die here in this hellish place. You need to get her back to Arkham and put an end to that monster plaguing her nightmares."
 msgstr ""
+"당신 옆의 점액 속에서 리나 후설이 허우적거리고 있습니다. 그녀는 구덩이 가장자리를 붙잡고 기어 올라가, 숨을 고르며 바닥에 점액을 뱉어 냅니다. 그녀가 두려움과 당혹감이 어린 표정으로 당신을 내려다보는데, 그 뒤로 기이한 형체가 천천히 몸을 일으킵니다. 돌아서서 마주한 리나 위로, 가시 돋친 거대한 괴물의 그림자가 드리워집니다. “널 본 적이 있어.” 그녀가 말합니다. “나 때문에 온 거구나. 나를 데려가려고 온 거야!”\n"
+"여기까지 와서 리나가 이 지옥 같은 곳에서 죽게 놔둘 수는 없습니다. 아컴으로 데려가, 악몽 속에서 그녀를 괴롭히는 저 괴물을 끝장내야 합니다."
 
 msgid "Remove the Lina Husserl story asset from the game."
-msgstr ""
+msgstr "‘리나 후설’ 이야기 자산을 게임에서 제거합니다."
 
 msgid "Spawn the set-aside Lina Husserl enemy at Bone Pit."
-msgstr ""
+msgstr "치워 두었던 ‘리나 후설’ 적을 ‘뼈 구덩이’에 출현시킵니다."
 
 msgid "Add the set-aside act 4a—“Lina’s Nightmare” to the act deck. Advance directly to act 4a (do not resolve act 3b)."
-msgstr ""
+msgstr "치워 두었던 주요목적 4a—“리나의 악몽”을 주요목적 덱에 추가합니다. 곧바로 주요목적 4a로 진행합니다(주요목적 3b는 해결하지 않습니다)."
 
 msgid ""
 "Squirming in the ooze beside you is the form of Eugene Peel. “You insolent fool!” he shouts at you as he moves toward the side of the pit. Grasping the ledge, he climbs out. “Your meddling stops here,” he says, and reaches beneath his coat to draw a wicked-looking dagger. “Prepare to meet your fate, so far from—”\n"
 "His threats are stopped short as a great monster leaps into view, landing to perch on a nearby rock. It snarls at Eugene, baring rows of sharp teeth. He looks on with horror as the creature slowly stalks down from its perch. But you’ve come too far to let Eugene die here in this hellish place. You need to get him back to Arkham, to face real justice for his crimes."
 msgstr ""
+"당신 옆의 점액 속에서 유진 필이 허우적거리고 있습니다. “이 건방진 머저리가!” 구덩이 가장자리로 다가가며 그가 고함칩니다. 가장자리를 붙잡고 기어 올라간 그가 말합니다. “네놈의 참견도 여기까지다.” 그러고는 코트 밑에서 흉악하게 생긴 단검을 뽑아 듭니다. “최후를 맞을 각오나 해라, 이렇게 먼 곳에서—”\n"
+"거대한 괴물이 불쑥 뛰어들어 가까운 바위 위에 내려앉자, 그의 협박이 뚝 끊깁니다. 괴물은 줄줄이 늘어선 날카로운 이빨을 드러내며 유진에게 으르렁거립니다. 괴물이 바위에서 천천히 내려와 다가오는 모습을, 그는 공포에 질린 채 바라봅니다. 그러나 여기까지 와서 유진이 이 지옥 같은 곳에서 죽게 놔둘 수는 없습니다. 아컴으로 데려가, 저지른 죄에 대해 정당한 심판을 받게 해야 합니다."
 
 msgid "Remove the Eugene Peel story asset from the game."
-msgstr ""
+msgstr "‘유진 필’ 이야기 자산을 게임에서 제거합니다."
 
 msgid "Spawn the set-aside Eugene Peel enemy at Bone Pit."
-msgstr ""
+msgstr "치워 두었던 ‘유진 필’ 적을 ‘뼈 구덩이’에 출현시킵니다."
 
 msgid "Add the set-aside act 4a—“Mr. Peel’s Scheme” to the act deck. Advance directly to act 4a (do not resolve act 3b)."
-msgstr ""
+msgstr "치워 두었던 주요목적 4a—“필 씨의 계략”을 주요목적 덱에 추가합니다. 곧바로 주요목적 4a로 진행합니다(주요목적 3b는 해결하지 않습니다)."
 
 msgid "For each story asset in the victory display when the scenario ended, choose an investigator to earn 1 bonus experience."
-msgstr ""
+msgstr "시나리오가 끝났을 때 승점 더미에 있었던 이야기 자산마다, 경험치를 추가로 1만큼 얻을 조사자를 한 명 선택합니다."
 
 msgid "Bonus XP"
-msgstr ""
+msgstr "추가 경험치"
 
 msgid "the investigators failed to solve the case."
-msgstr ""
+msgstr "조사자들이 사건을 해결하지 못했다."
 
 msgid "the investigators saved Lina Husserl."
-msgstr ""
+msgstr "조사자들이 리나 후설을 구했다."
 
 msgid "the investigators stopped Eugene Peel."
-msgstr ""
+msgstr "조사자들이 유진 필을 막았다."
 
 msgid "the investigators stopped Albrecht Husserl."
-msgstr ""
+msgstr "조사자들이 알브레히트 후설을 막았다."
 
 msgid "the culprit is still at large."
-msgstr ""
+msgstr "범인이 아직 잡히지 않았다."
 
 msgid "Was the Aziza Steer story asset was under an investigator’s control when the scenario ended?"
-msgstr ""
+msgstr "시나리오가 끝났을 때, ‘아지자 스티어’ 이야기 자산이 조사자의 조종하에 있었습니까?"
 
 msgid "The investigators have earned the Aziza Steer <i>(Hardboiled)</i> campaign reward card. Add this card to the player card pool."
-msgstr ""
+msgstr "조사자들은 ‘아지자 스티어<i>(비정함)</i>’ 캠페인 보상 카드를 얻었습니다. 이 카드를 플레이어 카드 풀에 추가합니다."
 
 msgid "The strength of the many threats arrayed against the Husserl family prove too much for you. Despite your best efforts, you succumb to the will of the Dimensional Shambler as you are dragged into the bone pit of the otherworld."
-msgstr ""
+msgstr "후설 가문을 노리는 수많은 위협은 당신이 감당하기에 너무나 강력했습니다. 온 힘을 다했지만, 당신은 차원 속을 휘청대는 자의 의지에 굴복하고 다른 세계의 뼈 구덩이 속으로 끌려 들어갑니다."
 
 msgid "It took every ounce of strength you could muster, but you were able to convince Lina Husserl to face her deepest fears and defeat the monster of her nightmares. You don’t know how her paintings reached across the veil between worlds to call the Shambler to Arkham, but you suggest she maybe stop painting the things she sees in her dreams."
-msgstr ""
+msgstr "남은 힘을 모조리 짜내야 했지만, 당신은 리나 후설이 가장 깊은 두려움을 마주하고 악몽 속의 괴물을 물리치도록 설득해 냈습니다. 그녀의 그림이 어떻게 세계 사이의 장막을 넘어 휘청대는 자를 아컴으로 불러들였는지는 알 수 없지만, 당신은 꿈에서 본 것을 그리는 일은 이제 그만두는 편이 좋겠다고 넌지시 권합니다."
 
 msgid "Despite being just one man, Eugene Peel was a leader among his peers in the occult. With him removed, the cult has gone quiet."
-msgstr ""
+msgstr "유진 필은 고작 한 사람에 지나지 않았지만, 비밀스러운 주술에 심취한 동료들 사이에서는 지도자였습니다. 그가 사라지자, 사교는 잠잠해졌습니다."
 
 msgid "You return to Arkham with Albrecht Husserl in tow, and are quick to hand him over to the authorities. You can only hope that the Husserl family doesn’t have the entire Arkham Police Force in their pocket."
-msgstr ""
+msgstr "당신은 알브레히트 후설을 끌고 아컴으로 돌아와, 곧바로 당국에 넘깁니다. 후설 가문이 아컴 경찰을 통째로 주머니 속에 넣고 있지는 않기를 바랄 뿐입니다."
 
 msgid "Despite your best efforts, you are unable to keep the Dimensional Shambler from claiming its next victim. You escape back to Arkham, where you can only hope that these events are well and truly done."
-msgstr ""
+msgstr "온 힘을 다했지만, 차원 속을 휘청대는 자가 다음 희생자를 데려가는 것을 막지는 못했습니다. 당신은 아컴으로 무사히 돌아와, 이 모든 일이 정말로 완전히 끝났기를 바랄 뿐입니다."
 
 msgid "You weren’t able to locate and recover Elias, but the progress you did make seems to have satisfied the city. Arkham is quick to recover, the city seemingly eager to forget all of the business of the investigation of the Husserl family. Josephine steps into the position of power and authority left vacant by her missing husband, and the leadership of the Husserl family continues to thrive in the city, albeit with a bit more caution."
-msgstr ""
+msgstr "엘리아스를 찾아 데려오지는 못했지만, 도시는 당신이 거둔 성과에 만족한 듯합니다. 아컴은 빠르게 평온을 되찾고, 후설 가문의 수사와 관련된 일은 어서 잊고 싶어 하는 눈치입니다. 실종된 남편이 비운 권력과 권위의 자리는 조세핀이 이어받고, 후설 가문은 조금 더 조심스러워졌을 뿐 여전히 이 도시에서 위세를 누립니다."

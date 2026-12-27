@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 
 msgid "Interlude: Friends in Low Places"
-msgstr ""
+msgstr "막간: 암흑가의 연줄"
 
 msgid ""
 "You and Detective Reynolds meet up at Velma’s Diner in the early morning to discuss what’s next. With the police department alerted to the situation at the meat packing facility, the detective has his eyes set on the person responsible.\n"
@@ -26,42 +26,52 @@ msgid ""
 "Together you go over the plan: Kane will get your names on the guest list for the party. You’ll arrive, where you and the detective will attempt to detain Wilkes. When Reynolds suggests having police backup on standby, Charlie shakes his head. “Wilkes will know what you’re planning,” the former mayor says. “If he gets wind the fuzz are waiting for him, there’s no telling what he’ll do.”\n"
 "Charlie glances out the windows of the diner, scanning the dark street outside as he speaks. “There’s one person in particular you should keep an eye out for: Priscilla Thomas. She’s a savvy businesswoman from Boston looking to make a distribution deal with Wilkes to get his product shipped throughout the state. It would be best to try and convince her this is a bad idea, however you need to. But, according to my contacts, Miss Thomas isn’t part of Wilkes’s organization, so… well, try using words, not fists.”"
 msgstr ""
+"당신은 이른 아침 벨마네 식당에서 레이놀즈 형사를 만나 앞으로의 일을 논의합니다. 육가공 공장의 상황은 이미 경찰에 알렸고, 이제 형사는 이 일의 책임자를 노리고 있습니다.\n"
+"“그 빌어먹을 놈들한테서 이름을 하나 캐냈습니다.” 김이 피어오르는 커피잔을 앞에 두고, 레이놀즈가 나지막이 말합니다. “윌크스. 하워드 윌크스. 조금 알아봤는데, 힘깨나 쓰는 자더군요. 돈도 많고, 친구도 많고. 얼마 전에는 아컴 북부에 새 아파트를 지었답니다. 자기는 그걸 펜트하우스라고 부른다나. 프랑스식 설계라던가요.” 레이놀즈가 어깨를 으쓱합니다. “아무튼, 자기 공장 사람들이 사교도가 되거나 괴물이 되어 가는 동안, 정작 본인은 은둔자처럼 지냈습니다. 몇 주째 집 밖으로 나오지도 않고, 아무도 들이지 않았죠. 적어도 오늘 밤까지는 말입니다.”\n"
+"레이놀즈의 말에 따르면, 윌크스 씨는 오늘 펜트하우스에서 파티를 연다고 합니다. 돈을 뿌려 대며 아컴 바깥에서 온 사업가들의 환심을 사려는 자리라는 것입니다. “유통 지역을 넓혀서 그 더러운 고기를 도시 바깥까지 팔아 치울 속셈입니다. 그렇게 놔둘 수는 없죠. 우리도 그 파티에 들어가야 합니다. 마침 우리를 들여보내 줄 만한 사람을 알고 있습니다.”\n"
+"때맞추어 식당 문에 달린 종이 울립니다. 레이놀즈 형사의 시선을 따라가 보니, 낯익은 얼굴이 들어옵니다. 둥근 얼굴에 머리가 벗겨진 후줄근한 남자가, 해진 회색 정장에 초록색 넥타이를 매고 있습니다. 찰리 케인은 종업원에게 친근하게 고개를 끄덕이고는, 당신이 앉은 자리로 와서 레이놀즈 옆에 슬쩍 앉습니다.\n"
+"“와 주셔서 다행입니다, 시장님.” 형사가 말합니다.\n"
+"그 말에 찰리가 인상을 찌푸립니다. “짧게 끝냅시다.” 그가 어깨 너머를 돌아보며 말합니다.\n"
+"“아직도 놈들이 쫓아올까 봐 걱정입니까?” 레이놀즈가 묻습니다.\n"
+"찰리가 심각한 표정으로 형사를 바라봅니다. “놈들은 언제나 쫓아오고 있소.”\n"
+"당신들은 함께 계획을 점검합니다. 케인이 파티의 손님 명단에 당신의 이름을 올려 줄 것입니다. 파티에 도착하면, 당신과 형사가 윌크스를 붙잡습니다. 레이놀즈가 경찰 지원을 대기시키자고 하자, 찰리가 고개를 젓습니다. “윌크스가 눈치챌 거요.” 전 시장이 말합니다. “짭새들이 기다리고 있다는 낌새라도 채면, 무슨 짓을 할지 모르오.”\n"
+"찰리는 식당 창밖의 어두운 거리를 살피며 말을 잇습니다. “특히 눈여겨봐야 할 사람이 하나 있소. 프리실라 토머스. 보스턴에서 온 수완 좋은 사업가인데, 윌크스의 물건을 주 전역에 유통하는 계약을 맺으려 하고 있소. 무슨 수를 쓰든, 그게 좋은 생각이 아니라고 설득하는 것이 최선일 거요. 하지만 내가 들은 바로는, 토머스 양은 윌크스의 조직에 속한 사람이 아니오. 그러니… 뭐, 주먹 말고 말로 해 보시오.”"
 
 msgid "If there are exactly 12 [blood] tokens in the chaos bag:"
-msgstr ""
+msgstr "혼돈 주머니에 [blood] 토큰이 정확히 12개 있다면:"
 
 msgid "<i>“Thanks for the help, Charlie. If you decide to run again, I’ll be sure to vote for you this time.”</i>"
-msgstr ""
+msgstr "<i>“도와줘서 고마워요, 찰리. 다시 출마하시면, 이번에는 꼭 당신을 뽑겠습니다.”</i>"
 
 msgid "<i>“Why don’t you come with us, Charlie? Let whoever’s after you know you’re not afraid of them.”</i>"
-msgstr ""
+msgstr "<i>“우리와 함께 가시죠, 찰리. 누가 뒤를 쫓든 두렵지 않다는 걸 보여 주는 겁니다.”</i>"
 
 msgid "Charlie snorts derisively. “I don’t think I’ll be running again. Not in a campaign, at least,” he says, and then fixes his steely glare solidly on you. “You must not fail at this. If Wilkes is allowed to continue, and if he secures that deal with Priscilla, then it won’t be long before all of Massachusetts is overrun with those… things.”"
-msgstr ""
+msgstr "찰리가 코웃음을 칩니다. “다시 뛸 일은 없을 것 같소. 적어도 선거판에서는.” 그러고는 강철 같은 눈빛으로 당신을 똑바로 쏘아봅니다. “이 일은 절대 실패해선 안 되오. 윌크스가 이대로 활개 치도록 놔두고, 프리실라와 거래까지 성사시킨다면, 머지않아 매사추세츠 전체가 그… 괴물들로 들끓게 될 거요.”"
 
 msgid "Charlie narrows his eyes at you as he considers your request. You can tell that he is mulling over all that has happened so far in your efforts to help the people of the Waterfront District…"
-msgstr ""
+msgstr "찰리는 눈을 가늘게 뜨고 당신의 부탁을 곰곰이 생각합니다. 강변 수몰지구 사람들을 돕기 위해 당신이 지금까지 해 온 모든 일을 하나하나 되짚어 보는 듯합니다…"
 
 msgid "If all of the following circumstances are true:"
-msgstr ""
+msgstr "다음 조건을 모두 만족한다면:"
 
 msgid "<i>The investigators spared Julia Stern</i> or <i>the investigators killed Julia Stern</i> is recorded in your campaign log."
-msgstr ""
+msgstr "캠페인 기록지에 <i>조사자들이 줄리아 스턴을 살려 주었다</i> 또는 <i>조사자들이 줄리아 스턴을 죽였다</i>가 기록되어 있습니다."
 
 msgid "<i>The investigators completed their search</i> is recorded in your campaign log."
-msgstr ""
+msgstr "캠페인 기록지에 <i>조사자들이 수색을 끝마쳤다</i>가 기록되어 있습니다."
 
 msgid "No investigator has The Blood Blight weakness in their deck."
-msgstr ""
+msgstr "덱에 ‘피의 마름병’ 약점이 있는 조사자가 한 명도 없습니다."
 
 msgid "Charlie stands from his spot in the booth, reaching to shake hands with Detective Reynolds, and then with you. As you grip his hand there’s a pause. You can hear the quickening of his heartbeat as you hold his hand in a firm grip. You can feel his pulse through the handshake, and you can smell the fear growing in him. After a moment he rips his hand away with a sudden jerk, and rushes to the exit without another word."
-msgstr ""
+msgstr "찰리가 자리에서 일어나 레이놀즈 형사와 악수하고, 이어서 당신에게도 손을 내밉니다. 그 손을 맞잡자, 잠시 정적이 흐릅니다. 손을 꽉 쥐고 있자니, 찰리의 심장이 점점 빠르게 뛰는 소리가 들립니다. 맞잡은 손으로 맥박이 전해지고, 그의 안에서 커져 가는 공포의 냄새가 풍깁니다. 잠시 후, 찰리는 흠칫하며 손을 뿌리치고는 한마디 말도 없이 출구로 뛰쳐나갑니다."
 
 msgid "Charlie sighs. “You’ve done a lot to help the people of the Waterfront,” he says. “These are civilians who are under the thumb of people like Wilkes, and you’ve gone to great lengths to see that justice is served. Alright. I’ll join you at the party.”"
-msgstr ""
+msgstr "찰리가 한숨을 내쉽니다. “강변 사람들을 돕느라 참 많은 일을 하셨소.” 그가 말합니다. “윌크스 같은 자들의 손아귀에 놓인 평범한 시민들을 위해, 정의를 바로 세우려고 온 힘을 다하셨지. 좋소. 나도 파티에 함께 가겠소.”"
 
 msgid "Any one investigator may become the bearer of the Charlie Kane story asset. This asset can be found in the <b>Friends in Low Places</b> encounter set, which is indicated with the following encounter set symbol:"
-msgstr ""
+msgstr "조사자 중 아무나 한 명이 ‘찰리 케인’ 이야기 자산의 보유자가 되어도 됩니다. 이 자산은 다음 조우 세트 기호로 표시된 <b>암흑가의 연줄</b> 조우 세트에 있습니다:"
 
 msgid "Charlie sighs. “You’ve done a lot to help the people of the Waterfront,” he says. “But it’s not enough, and you’re not done. And what’s worse, you’ve drawn a lot of attention. Attention I can’t afford. I’m sorry but I’ve already done too much. You’re on your own.”"
-msgstr ""
+msgstr "찰리가 한숨을 내쉽니다. “강변 사람들을 돕느라 참 많은 일을 하셨소.” 그가 말합니다. “하지만 그걸로는 부족하고, 아직 끝나지도 않았소. 게다가 사람들의 이목을 너무 많이 끌었소. 나로서는 감당할 수 없을 만큼. 미안하지만, 나는 이미 도울 만큼 도왔소. 이제부터는 알아서 하시오.”"

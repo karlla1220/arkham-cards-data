@@ -12,123 +12,125 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 
 msgid "A Powerful Hunger"
-msgstr ""
+msgstr "강렬한 굶주림"
 
 msgid ""
 "\"To say that we actually believed in vampires or werewolves would be a carelessly inclusive statement. Rather must it be said that we were not prepared to deny the possibility of certain unfamiliar and unclassified modifications of vital force and attenuated matter; existing very infrequently in three-dimensional space because of its more intimate connexion with other spatial units, yet close enough to the boundary of our own to furnish us occasional manifestations which we, for lack of a proper vantage-point, may never hope to understand.\"\n"
 "- H.P. Lovecraft, \"The Shunned House\""
 msgstr ""
+"“우리가 흡혈귀나 늑대인간의 존재를 정말로 믿었다고 말한다면, 이는 경솔하게 뭉뚱그린 표현일 것이다. 그보다는, 생명력과 희박해진 물질이 낯설고 분류되지 않은 형태로 변할 가능성을 부정할 준비가 되어 있지 않았다고 말해야 옳다. 그러한 존재는 다른 공간 단위와 더 긴밀하게 연결되어 있기에 3차원 공간에는 아주 드물게만 나타나지만, 우리 공간의 경계와도 충분히 가까워 이따금 그 모습을 드러내며, 마땅한 관점을 갖지 못한 우리로서는 영영 이해하기를 바랄 수 없는 것이다.”\n"
+"- H.P. 러브크래프트, “금단의 저택”"
 
 msgid "Hide and Seek"
-msgstr ""
+msgstr "숨바꼭질"
 
 msgid "Defeat Julia Stern before agenda 2a advances in <i>River of Blood</i>."
-msgstr ""
+msgstr "<i>피의 강</i>에서 주요사건 2a가 진행되기 전에 ‘줄리아 스턴’을 쓰러뜨리십시오."
 
 msgid "Friendly Neighborhood Investigator"
-msgstr ""
+msgstr "친절한 우리 동네 조사자"
 
 msgid "Do not let a single [[Civilian]] enemy get defeated during <i>River of Blood</i>."
-msgstr ""
+msgstr "<i>피의 강</i>을 진행하는 동안, [[민간인]] 적이 하나도 쓰러지지 않게 하십시오."
 
 msgid "Trophy Collector"
-msgstr ""
+msgstr "전리품 수집가"
 
 msgid "Add Fang of Zburamoarte to any investigator’s deck."
-msgstr ""
+msgstr "‘즈부라모아르테의 송곳니’를 아무 조사자의 덱에 추가하십시오."
 
 msgid "No Meat-Slab Unhooked"
-msgstr ""
+msgstr "고깃덩이 하나까지 샅샅이"
 
 msgid "Finish <i>New Horizons</i> with every location revealed, and with no clues remaining on locations."
-msgstr ""
+msgstr "모든 장소가 공개되고 장소에 남은 단서가 없는 상태로 <i>새로운 지평</i>을 완료하십시오."
 
 msgid "Filing Paperwork"
-msgstr ""
+msgstr "서류 정리"
 
 msgid "Add either Forged Permit or Sanguine Song to any investigator’s deck."
-msgstr ""
+msgstr "‘위조 허가증’이나 ‘핏빛 노래’를 아무 조사자의 덱에 추가하십시오."
 
 msgid "That'll Learn Him"
-msgstr ""
+msgstr "이제 정신 좀 차렸겠지"
 
 msgid "Use the ability on Zburamoarte’s Lair to deal the killing blow to Zburamoarte in <i>New Horizons</i>."
-msgstr ""
+msgstr "<i>새로운 지평</i>에서 ‘즈부라모아르테의 소굴’에 있는 기능을 사용하여 ‘즈부라모아르테’에게 최후의 일격을 가하십시오."
 
 msgid "Safety Inspector"
-msgstr ""
+msgstr "안전 점검관"
 
 msgid "Do not let a single [[Civilian]] enemy get defeated during <i>New Horizons</i>."
-msgstr ""
+msgstr "<i>새로운 지평</i>을 진행하는 동안, [[민간인]] 적이 하나도 쓰러지지 않게 하십시오."
 
 msgid "Thanks for Your Vote"
-msgstr ""
+msgstr "소중한 한 표 감사합니다"
 
 msgid "Add Charlie Kane to any investigator’s deck."
-msgstr ""
+msgstr "‘찰리 케인’을 아무 조사자의 덱에 추가하십시오."
 
 msgid "Hell Hath No Fury"
-msgstr ""
+msgstr "여자가 한을 품으면"
 
 msgid "Have Julia Stern deal the killing blow to Howard Wilkes in <i>Blood Money</i>."
-msgstr ""
+msgstr "<i>피 묻은 돈</i>에서 ‘줄리아 스턴’이 ‘하워드 윌크스’에게 최후의 일격을 가하게 하십시오."
 
 msgid "Look Out Below"
-msgstr ""
+msgstr "아래쪽 조심하세요"
 
 msgid "Use the Balcony location’s ability to defeat Howard Wilkes in <i>Blood Money</i>."
-msgstr ""
+msgstr "<i>피 묻은 돈</i>에서 ‘발코니’ 장소의 기능을 사용하여 ‘하워드 윌크스’를 쓰러뜨리십시오."
 
 msgid "A Party Everyone Can Enjoy"
-msgstr ""
+msgstr "모두가 즐거운 파티"
 
 msgid "Do not let a single [[Civilian]] enemy get defeated during <i>Blood Money</i>."
-msgstr ""
+msgstr "<i>피 묻은 돈</i>을 진행하는 동안, [[민간인]] 적이 하나도 쓰러지지 않게 하십시오."
 
 msgid "If You Can't Beat Them..."
-msgstr ""
+msgstr "놈들을 쓰러뜨릴 수 없다면..."
 
 msgid "Complete the <i>Blood Money</i> scenario with each available copy of Suspicious Guest in the victory display."
-msgstr ""
+msgstr "사용할 수 있는 ‘수상한 손님’ 사본이 모두 승점 더미에 있는 상태로 <i>피 묻은 돈</i> 시나리오를 완료하십시오."
 
 msgid "You Got Red on You"
-msgstr ""
+msgstr "몸에 빨간 게 묻었는데요"
 
 msgid "Seal 3 [blood] tokens on your investigator in a single round."
-msgstr ""
+msgstr "한 라운드 동안 당신의 조사자에게 [blood] 토큰을 3개 봉인하십시오."
 
 msgid "Don't Forget Your PPE"
-msgstr ""
+msgstr "보호구 착용은 필수"
 
 msgid "Finish <i>Children of Blood</i> with 0 [blood] tokens in the chaos bag."
-msgstr ""
+msgstr "혼돈 주머니에 [blood] 토큰이 0개인 상태로 <i>피의 자식들</i>을 완료하십시오."
 
 msgid "Bathed in Blood"
-msgstr ""
+msgstr "피로 목욕하다"
 
 msgid "Finish <i>Children of Blood</i> with 12 [blood] tokens in the chaos bag."
-msgstr ""
+msgstr "혼돈 주머니에 [blood] 토큰이 12개인 상태로 <i>피의 자식들</i>을 완료하십시오."
 
 msgid "And All I Got Were These Bloody Fangs"
-msgstr ""
+msgstr "남은 건 이 피 묻은 송곳니뿐"
 
 msgid " Unlock the Chosen of Zburamoarte campaign reward card."
-msgstr ""
+msgstr " ‘즈부라모아르테의 선택받은 자’ 캠페인 보상 카드를 획득하십시오."
 
 msgid "It's Part of My Backstory"
-msgstr ""
+msgstr "이게 다 제 과거사라서요"
 
 msgid "Complete <i>Children of Blood</i> with the following investigators:"
-msgstr ""
+msgstr "다음 조사자로 <i>피의 자식들</i>을 완료하십시오:"
 
 msgid "Daniela Reyes"
-msgstr ""
+msgstr "다니엘라 레예스"
 
 msgid "Miguel de la Cruz"
-msgstr ""
+msgstr "미겔 데 라 크루스"
 
 msgid "Waterfront Wet Work"
-msgstr ""
+msgstr "강변의 피 튀기는 작업"
 
 msgid "Complete <i>Children of Blood</i> campaign on the following difficulties:"
-msgstr ""
+msgstr "다음 난이도로 <i>피의 자식들</i> 캠페인을 완료하십시오:"
