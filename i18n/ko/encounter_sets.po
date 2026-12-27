@@ -1352,43 +1352,43 @@ msgid "Blood Money"
 msgstr "피 묻은 돈"
 
 msgid "Afflicted"
-msgstr ""
+msgstr "고통받는 자들"
 
 msgid "Agents of Zburamoarte"
-msgstr ""
+msgstr "즈부라모아르테의 권속"
 
 msgid "Blood Blight"
-msgstr ""
+msgstr "피의 마름병"
 
 msgid "Blood Moon"
-msgstr ""
+msgstr "핏빛 달"
 
 msgid "Bloodthirst"
-msgstr ""
+msgstr "피의 갈증"
 
 msgid "Children of Blood"
 msgstr "피의 자손"
 
 msgid "Hunted"
-msgstr ""
+msgstr "쫓기다"
 
 msgid "Misinformation"
-msgstr ""
+msgstr "허위 정보"
 
 msgid "Mongrels"
-msgstr ""
+msgstr "들개 떼"
 
 msgid "Preyed Upon"
-msgstr ""
+msgstr "먹잇감"
 
 msgid "Sanguine Secrets"
-msgstr ""
+msgstr "핏빛 비밀"
 
 msgid "Stalked"
-msgstr ""
+msgstr "쫓기는 자"
 
 msgid "Vermin"
-msgstr ""
+msgstr "해충"
 
 msgid "Riddles and Games"
 msgstr ""
@@ -1412,4 +1412,4 @@ msgid "Traces to Nowhere"
 msgstr "끊어진 흔적"
 
 msgid "Dimensional Madness"
-msgstr ""
+msgstr "차원의 광기"
